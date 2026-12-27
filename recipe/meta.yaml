@@ -3,7 +3,7 @@
 
 package:
   name: r-ggstatsplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fde68c505510240a5a1b416efccf4c29e4ab5bf3ee257932103ead86a3f1f5e8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
